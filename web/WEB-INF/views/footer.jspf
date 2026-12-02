@@ -1,0 +1,10 @@
+<%@ page pageEncoding="UTF-8" %>
+</main>
+<footer class="footer">
+    <div class="wrap">
+        <span>AgentHub · курсовая работа · Java Servlets + JSP + JDBC</span>
+        <span>6 таблиц · 7 автоматизированных бизнес-процессов</span>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Нормализация переводов строк
+* text=auto eol=lf
+
+# Windows-скрипты должны оставаться с CRLF
+*.bat text eol=crlf
+
+# Бинарные файлы
+*.png binary
+*.jpg binary
+*.docx binary
+*.jar binary
